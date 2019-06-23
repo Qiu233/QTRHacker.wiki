@@ -1,6 +1,11 @@
 **This manual is for the version: 3.1.7034.22231(ENG)**  
 Unless especially pointed out,all the functions following mentiond is available in servers(TShock or not).
 
+# Overlook
+This hack is named "QTRHacker" of which the first letter "Q" is from my name.
+It has been 4 years since the time I began to make this hack and now the developing is delayed for my busy studying in school.After my college entrance examination next year,I'll back to this again.
+In the last 4 years,this hack has been rebuilt several times.Now it's much stronger than other memory hacks of Terraria.
+
 # FaQ & MainPage
 * .NET Framework 4.6.2 is needed.
 * VC redist is needed.
