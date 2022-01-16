@@ -11,8 +11,10 @@ This solution is made up of several projects as well as some pre-prepared resour
 The recommended IDE for this hack is ``Visual Studio 2022``.  
 You should make sure the following components are installed.  
 * .NET Framework 4.6 SDK or above
-* C++/CLI support for v143
 * .NET 5 SDK
+* VC++ v143
+* C++/CLI support for v143
 
 ### Compilation
-With everything's done, open the solution file with Visual Studio and press ``Ctrl + F5``.
+With everything's done, open the solution file with Visual Studio and press ``Ctrl + F5``.  
+If you don't want to install/use Visual Studio, you can find several batch files in the solution root to build the hack.
